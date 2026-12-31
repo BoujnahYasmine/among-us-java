@@ -1,0 +1,747 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.0" orientation="orthogonal" renderorder="right-down" width="80" height="50" tilewidth="24" tileheight="24" infinite="0" nextlayerid="12" nextobjectid="146">
+ <tileset firstgid="1" name="ship" tilewidth="24" tileheight="24" tilecount="158" columns="16">
+  <image source="tileset.png" width="384" height="240"/>
+  <tile id="0"><properties><property name="type" value="floor"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="1"><properties><property name="type" value="corridor"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="2"><properties><property name="type" value="wall"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="3"><properties><property name="type" value="floor_blue"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="4"><properties><property name="type" value="floor_wood"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="5"><properties><property name="type" value="floor_red"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="6"><properties><property name="type" value="task"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="7"><properties><property name="type" value="vent"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="8"><properties><property name="type" value="emergency"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="9"><properties><property name="type" value="spawn"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="10"><properties><property name="type" value="floor_green"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="11"><properties><property name="type" value="wall_top"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="12"><properties><property name="type" value="table"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="13"><properties><property name="type" value="table"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="14"><properties><property name="type" value="table"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="15"><properties><property name="type" value="table"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="16"><properties><property name="type" value="chair"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="17"><properties><property name="type" value="bed"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="18"><properties><property name="type" value="bed"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="19"><properties><property name="type" value="scanner"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="20"><properties><property name="type" value="scanner"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="21"><properties><property name="type" value="scanner"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="22"><properties><property name="type" value="scanner"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="23"><properties><property name="type" value="engine"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="24"><properties><property name="type" value="engine"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="25"><properties><property name="type" value="engine"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="26"><properties><property name="type" value="engine"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="27"><properties><property name="type" value="engine"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="28"><properties><property name="type" value="engine"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="29"><properties><property name="type" value="engine"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="30"><properties><property name="type" value="engine"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="31"><properties><property name="type" value="engine"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="32"><properties><property name="type" value="reactor"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="33"><properties><property name="type" value="reactor"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="34"><properties><property name="type" value="reactor"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="35"><properties><property name="type" value="reactor"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="36"><properties><property name="type" value="reactor"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="37"><properties><property name="type" value="reactor"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="38"><properties><property name="type" value="reactor"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="39"><properties><property name="type" value="reactor"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="40"><properties><property name="type" value="reactor"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="41"><properties><property name="type" value="desk_pc"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="42"><properties><property name="type" value="desk_pc"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="43"><properties><property name="type" value="desk_pc"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="44"><properties><property name="type" value="turret"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="45"><properties><property name="type" value="turret"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="46"><properties><property name="type" value="turret"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="47"><properties><property name="type" value="turret"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="48"><properties><property name="type" value="plant"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="49"><properties><property name="type" value="map_table"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="50"><properties><property name="type" value="map_table"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="51"><properties><property name="type" value="map_table"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="52"><properties><property name="type" value="map_table"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="53"><properties><property name="type" value="map_table"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="54"><properties><property name="type" value="map_table"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="55"><properties><property name="type" value="crate"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="56"><properties><property name="type" value="big_crate"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="57"><properties><property name="type" value="big_crate"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="58"><properties><property name="type" value="big_crate"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="59"><properties><property name="type" value="big_crate"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="60"><properties><property name="type" value="barrel"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="61"><properties><property name="type" value="panel"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="62"><properties><property name="type" value="shield_gen"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="63"><properties><property name="type" value="shield_gen"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="64"><properties><property name="type" value="shield_gen"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="65"><properties><property name="type" value="shield_gen"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="66"><properties><property name="type" value="o2_tank"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="67"><properties><property name="type" value="o2_tank"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="68"><properties><property name="type" value="couch"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="69"><properties><property name="type" value="couch"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="70"><properties><property name="type" value="couch"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="71"><properties><property name="type" value="dish"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="72"><properties><property name="type" value="dish"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="73"><properties><property name="type" value="dish"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="74"><properties><property name="type" value="dish"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="75"><properties><property name="type" value="st_fuel_tank"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="76"><properties><property name="type" value="st_fuel_tank"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="77"><properties><property name="type" value="st_gas_can"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="78"><properties><property name="type" value="st_lever"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="79"><properties><property name="type" value="st_keypad"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="80"><properties><property name="type" value="st_manifold"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="81"><properties><property name="type" value="st_manifold"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="82"><properties><property name="type" value="st_cams"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="83"><properties><property name="type" value="st_cams"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="84"><properties><property name="type" value="st_microscope"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="85"><properties><property name="type" value="st_trash"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="86"><properties><property name="type" value="st_chute"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="87"><properties><property name="type" value="st_chute"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="88"><properties><property name="type" value="st_chute"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="89"><properties><property name="type" value="st_chute"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="90"><properties><property name="type" value="st_target"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="91"><properties><property name="type" value="st_target"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="92"><properties><property name="type" value="st_filter"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="93"><properties><property name="type" value="st_water_plant"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="94"><properties><property name="type" value="st_wheel"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="95"><properties><property name="type" value="st_wheel"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="96"><properties><property name="type" value="st_wheel"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="97"><properties><property name="type" value="st_wheel"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="98"><properties><property name="type" value="st_joystick"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="99"><properties><property name="type" value="st_card_reader"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="100"><properties><property name="type" value="st_upload"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="101"><properties><property name="type" value="st_download"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="102"><properties><property name="type" value="st_wires"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="103"><properties><property name="type" value="st_distributor"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="104"><properties><property name="type" value="st_power"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="105"><properties><property name="type" value="st_fuse_box"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="106"><properties><property name="type" value="st_radio"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="107"><properties><property name="type" value="st_shields"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="108"><properties><property name="type" value="st_shields"/><property name="solid" type="bool" value="true"/></properties></tile>
+  <tile id="109"><properties><property name="type" value="space0"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="110"><properties><property name="type" value="space1"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="111"><properties><property name="type" value="space2"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="112"><properties><property name="type" value="space3"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="113"><properties><property name="type" value="floor_v"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="114"><properties><property name="type" value="floor_blue_v"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="115"><properties><property name="type" value="floor_wood_v"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="116"><properties><property name="type" value="floor_red_v"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="117"><properties><property name="type" value="floor_green_v"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="118"><properties><property name="type" value="corridor_v"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="119"><properties><property name="type" value="shadow_top"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="120"><properties><property name="type" value="shadow_left"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="121"><properties><property name="type" value="shadow_right"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="122"><properties><property name="type" value="hazard"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="123"><properties><property name="type" value="corridor_light"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="124"><properties><property name="type" value="rug_pink0"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="125"><properties><property name="type" value="rug_pink1"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="126"><properties><property name="type" value="rug_pink2"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="127"><properties><property name="type" value="rug_pink3"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="128"><properties><property name="type" value="rug_pink4"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="129"><properties><property name="type" value="rug_pink5"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="130"><properties><property name="type" value="rug_pink6"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="131"><properties><property name="type" value="rug_pink7"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="132"><properties><property name="type" value="rug_pink8"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="133"><properties><property name="type" value="rug_blue0"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="134"><properties><property name="type" value="rug_blue1"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="135"><properties><property name="type" value="rug_blue2"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="136"><properties><property name="type" value="rug_blue3"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="137"><properties><property name="type" value="rug_blue4"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="138"><properties><property name="type" value="rug_blue5"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="139"><properties><property name="type" value="rug_blue6"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="140"><properties><property name="type" value="rug_blue7"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="141"><properties><property name="type" value="rug_blue8"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="142"><properties><property name="type" value="rug_gold0"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="143"><properties><property name="type" value="rug_gold1"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="144"><properties><property name="type" value="rug_gold2"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="145"><properties><property name="type" value="rug_gold3"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="146"><properties><property name="type" value="rug_gold4"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="147"><properties><property name="type" value="rug_gold5"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="148"><properties><property name="type" value="rug_gold6"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="149"><properties><property name="type" value="rug_gold7"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="150"><properties><property name="type" value="rug_gold8"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="151"><properties><property name="type" value="wd_window"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="152"><properties><property name="type" value="wd_poster_heart"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="153"><properties><property name="type" value="wd_poster_planet"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="154"><properties><property name="type" value="wd_clock"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="155"><properties><property name="type" value="wd_lamp"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="156"><properties><property name="type" value="wd_pipe"/><property name="solid" type="bool" value="false"/></properties></tile>
+  <tile id="157"><properties><property name="type" value="wd_exit"/><property name="solid" type="bool" value="false"/></properties></tile>
+ </tileset>
+ <layer id="1" name="space" width="80" height="50">
+  <data encoding="csv">
+110,111,113,110,111,111,110,111,111,111,110,110,110,112,111,110,113,113,111,111,110,110,111,110,110,110,110,110,110,113,111,111,110,111,110,110,113,113,113,111,110,110,110,110,111,110,113,110,113,113,110,110,113,110,113,110,110,111,111,110,110,110,113,111,110,110,110,110,111,110,111,110,110,111,110,111,110,110,110,110,
+113,112,110,113,110,110,113,111,110,113,110,110,111,110,110,110,110,111,110,111,110,110,113,110,111,113,110,110,113,112,110,110,111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,113,110,113,113,111,110,110,110,113,110,111,110,112,111,110,110,111,110,110,111,113,111,110,113,110,110,110,110,110,
+110,110,111,110,110,113,113,111,111,111,110,110,110,113,111,113,110,111,110,111,110,113,110,111,111,113,111,111,111,113,110,111,113,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,111,110,112,0,0,0,0,0,0,0,0,0,0,0,0,110,111,110,111,110,110,111,110,111,113,110,110,110,111,
+110,110,0,0,0,0,0,0,0,0,0,0,0,0,0,0,113,111,110,113,110,111,110,110,112,113,113,110,111,110,110,110,112,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,113,110,0,0,0,0,0,0,0,0,0,0,0,0,110,110,111,110,111,111,112,113,111,110,110,110,110,110,
+111,110,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,110,111,113,110,111,113,111,113,110,111,110,111,112,111,111,110,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,111,110,0,0,0,0,0,0,0,0,0,0,0,0,113,110,110,111,110,111,111,111,113,111,110,110,113,113,
+110,113,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,111,110,111,110,111,110,110,111,110,110,110,111,110,
+110,111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,110,111,110,110,110,111,110,113,112,111,113,111,110,
+111,111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,111,110,113,110,111,111,110,110,111,111,110,111,110,110,
+110,110,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,111,110,110,111,111,111,110,110,110,110,111,112,110,110,
+112,111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,113,110,110,111,111,111,113,111,112,110,111,111,110,110,
+111,113,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,110,111,113,110,110,110,110,110,111,111,110,110,110,
+110,111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,113,112,110,111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,112,110,110,0,0,0,0,0,0,0,0,0,0,0,0,113,110,112,110,111,111,110,112,110,110,110,110,110,111,
+110,111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,113,111,110,111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,110,110,0,0,0,0,0,0,0,0,0,0,0,0,111,111,111,112,110,110,110,110,110,111,113,111,111,111,
+110,110,0,0,0,0,0,0,0,0,0,0,0,0,0,0,111,111,112,111,110,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,113,111,111,111,110,113,0,0,0,0,0,0,112,110,113,110,111,112,110,111,110,110,110,113,113,111,110,111,111,
+110,111,112,110,110,0,0,0,0,0,0,110,111,110,111,110,111,110,111,110,113,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,111,110,110,110,111,0,0,0,0,0,0,110,110,110,110,110,113,113,111,113,110,112,110,111,111,113,110,111,
+110,111,113,110,110,0,0,0,0,0,0,112,110,110,111,110,110,113,110,110,113,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,113,110,0,0,0,0,0,0,0,0,0,0,0,110,110,110,111,111,110,111,113,111,110,110,113,111,110,111,110,
+113,110,111,111,110,0,0,0,0,0,0,110,110,111,110,110,111,110,113,113,110,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,111,111,0,0,0,0,0,0,0,0,0,0,0,111,110,110,110,111,110,110,111,111,111,113,110,110,110,110,110,
+110,110,111,110,113,0,0,0,0,0,0,110,110,110,110,111,111,110,111,110,112,0,0,0,0,0,0,0,0,0,0,0,0,113,110,110,111,113,110,0,0,0,0,0,0,113,110,110,110,110,110,110,113,0,0,0,0,0,0,0,0,0,0,0,110,113,111,110,0,0,0,0,0,0,0,0,0,0,0,110,
+0,0,0,0,0,0,0,0,0,0,0,0,113,111,113,110,110,113,110,111,110,0,0,0,0,0,0,0,0,0,0,0,0,110,110,111,110,110,110,0,0,0,0,0,0,111,113,110,110,110,111,110,110,0,0,0,0,0,0,0,0,0,0,0,113,110,111,111,0,0,0,0,0,0,0,0,0,0,0,110,
+0,0,0,0,0,0,0,0,0,0,0,0,111,110,111,111,0,0,0,0,0,0,0,0,0,0,110,110,110,111,110,110,113,110,110,110,110,110,110,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,111,110,110,110,0,0,0,0,0,0,0,0,0,0,0,111,
+0,0,0,0,0,0,0,0,0,0,0,0,110,110,110,110,0,0,0,0,0,0,0,0,0,0,113,111,110,111,110,110,111,113,110,111,113,111,111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,110,111,111,0,0,0,0,0,0,0,0,0,0,0,111,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,110,111,110,110,111,110,110,113,113,110,110,111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,113,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,112,110,110,110,113,110,110,110,110,110,111,110,111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,111,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,111,112,110,111,110,110,113,110,110,110,111,110,111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,111,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,110,113,111,110,111,113,110,113,110,113,110,110,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,110,110,113,111,110,110,113,111,111,110,110,110,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,113,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,110,110,111,111,113,113,113,110,112,111,111,113,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,111,
+0,0,0,0,0,0,0,0,0,0,0,0,110,111,110,110,0,0,0,0,0,0,0,0,0,0,110,113,111,110,111,113,113,110,110,110,112,111,111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,0,0,0,0,0,0,111,111,113,110,110,0,0,0,0,0,0,0,0,0,0,0,112,
+0,0,0,0,0,0,0,0,0,0,0,0,111,110,110,110,0,0,0,0,0,0,0,0,0,0,113,110,111,113,110,111,110,110,111,111,110,110,111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,0,0,0,0,0,0,110,111,110,113,112,0,0,0,0,0,0,0,0,0,0,0,111,
+0,0,0,0,0,0,0,0,0,0,0,0,113,113,110,111,110,111,110,110,110,110,110,111,110,110,112,111,111,110,110,110,113,111,113,110,110,111,112,0,0,0,0,0,0,110,110,111,113,110,111,110,111,110,111,110,111,0,0,0,0,0,0,111,111,110,111,113,0,0,0,0,0,0,0,0,0,0,0,111,
+0,0,0,0,0,0,0,0,0,0,0,0,110,110,110,111,110,110,113,110,111,111,111,110,110,113,111,112,110,111,110,110,111,111,110,111,111,113,113,0,0,0,0,0,0,110,113,111,110,110,110,111,110,110,110,110,110,0,0,0,0,0,0,113,110,113,113,111,0,0,0,0,0,0,0,0,0,0,0,113,
+0,0,0,0,0,0,0,0,0,0,0,0,110,111,110,110,110,111,113,111,111,110,110,113,110,113,111,110,113,110,111,110,113,110,113,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,111,113,111,113,111,111,110,0,0,0,0,0,0,110,110,111,110,110,110,110,0,0,0,0,0,0,110,110,111,113,
+113,113,113,113,113,0,0,0,0,0,0,111,111,113,110,111,113,110,110,113,113,0,0,0,0,0,0,0,0,0,0,0,0,110,110,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,110,111,110,111,111,110,0,0,0,0,0,0,110,110,110,110,111,110,110,0,0,0,0,0,0,113,110,110,110,
+110,111,111,111,111,0,0,0,0,0,0,110,113,110,110,113,113,110,110,111,111,0,0,0,0,0,0,0,0,0,0,0,0,110,110,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,111,113,111,113,110,110,110,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,111,111,111,
+111,111,113,110,110,0,0,0,0,0,0,111,110,110,111,110,111,113,110,111,113,0,0,0,0,0,0,0,0,0,0,0,0,111,110,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,111,110,110,113,111,110,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,111,110,113,110,
+110,111,110,111,110,0,0,0,0,0,0,110,110,111,111,110,110,110,110,111,113,0,0,0,0,0,0,0,0,0,0,0,0,110,111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,111,111,111,112,112,110,112,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,113,113,110,110,
+111,111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,113,111,111,113,0,0,0,0,0,0,0,0,0,0,0,0,111,111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,111,113,111,110,110,111,110,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,110,110,110,113,
+110,110,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,110,111,110,111,0,0,0,0,0,0,0,0,0,0,0,0,113,110,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,111,110,110,110,110,110,110,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,111,111,110,110,
+110,110,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,111,111,113,110,111,
+110,111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,112,113,111,110,
+110,111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,112,111,111,111,110,
+110,111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,0,0,0,0,0,0,0,0,0,0,0,0,110,112,110,111,110,
+110,113,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,113,0,0,0,0,0,0,0,0,0,0,0,0,110,110,111,111,110,
+110,110,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,112,0,0,0,0,0,0,0,0,0,0,0,0,110,111,110,110,113,
+113,110,0,0,0,0,0,0,0,0,0,0,0,0,0,0,113,111,110,111,110,110,111,113,113,110,110,110,110,111,110,111,110,111,113,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,0,0,0,0,0,0,0,0,0,0,0,0,110,110,111,110,111,
+112,110,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,110,110,110,111,111,111,110,110,111,111,113,111,110,110,111,112,110,113,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,110,110,111,111,110,110,110,113,110,110,113,110,110,110,113,111,110,111,
+110,110,0,0,0,0,0,0,0,0,0,0,0,0,0,0,111,110,113,110,110,111,110,110,111,110,113,111,110,110,111,110,110,113,110,111,110,113,113,111,110,111,113,111,110,111,110,111,113,113,0,0,0,0,0,0,0,0,0,0,0,0,110,111,110,110,111,111,110,110,111,111,110,110,110,110,112,110,111,110,
+110,110,113,111,110,111,111,111,111,111,113,113,110,111,110,110,110,111,110,110,113,111,111,113,110,111,110,110,110,111,113,110,110,110,110,111,113,110,110,111,110,113,110,110,110,110,110,110,111,110,111,112,110,110,110,110,111,111,110,110,111,110,110,110,110,113,110,113,113,111,110,112,110,111,110,110,110,110,113,111,
+113,113,111,111,110,111,111,110,111,110,111,111,111,111,111,112,110,110,110,110,113,110,110,110,111,110,111,110,113,112,110,111,110,113,110,110,111,111,111,110,111,110,110,110,111,110,110,110,111,111,110,113,112,110,110,112,113,110,111,112,113,110,110,110,110,113,113,110,110,110,110,111,111,111,110,110,110,110,110,111,
+111,110,111,110,110,110,110,110,110,110,113,112,110,110,110,110,110,111,112,110,110,110,110,111,110,111,111,110,110,110,111,111,110,110,110,110,111,110,112,113,111,113,113,110,113,110,112,110,110,110,112,111,110,113,113,111,110,110,110,110,113,111,112,110,110,111,110,110,110,110,110,111,110,111,110,110,111,110,110,110
+</data>
+ </layer>
+ <layer id="2" name="floor" width="80" height="50">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,4,4,4,4,4,4,4,4,115,4,4,4,4,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,115,0,0,0,0,0,1,1,1,1,114,114,1,114,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,6,6,6,6,6,6,6,6,6,117,6,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,4,4,4,4,4,4,4,4,115,4,4,4,4,115,4,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,6,6,6,6,6,6,6,117,6,6,6,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,4,4,115,4,4,4,4,4,4,115,4,4,4,4,4,0,0,0,0,0,1,1,1,114,1,114,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,6,6,6,6,6,6,6,6,6,6,6,6,2,2,2,119,2,2,2,119,2,2,2,119,2,2,119,2,2,2,2,115,4,4,4,4,4,115,115,115,4,4,4,4,4,4,4,2,2,119,119,2,1,1,1,1,1,1,1,114,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,6,6,6,6,6,6,6,6,6,6,6,6,2,2,2,119,2,2,119,2,2,2,2,2,2,2,2,2,2,2,2,4,4,4,4,115,4,4,4,4,115,4,4,115,4,4,4,2,2,2,2,2,1,114,1,1,114,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,6,6,6,6,6,117,6,6,117,6,6,6,2,2,2,2,2,2,2,2,2,119,2,2,2,119,2,119,2,2,2,4,4,4,4,4,4,4,4,4,115,4,4,4,4,4,4,2,2,2,2,2,1,1,1,1,114,114,1,1,1,114,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,6,6,6,6,6,6,6,6,6,6,6,6,2,2,119,2,119,119,2,2,2,2,2,119,2,2,119,2,2,2,2,4,4,4,4,115,4,4,4,4,4,4,4,4,4,4,4,2,2,2,2,2,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,117,6,6,6,6,6,6,6,6,6,6,6,0,0,0,0,0,0,0,11,11,11,11,11,11,11,11,11,11,0,0,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,0,0,0,0,0,1,1,1,1,114,1,114,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,6,6,6,6,6,6,6,6,6,6,6,6,0,0,0,0,0,0,0,11,11,11,11,11,118,11,11,11,11,0,0,4,4,4,4,4,4,4,4,4,4,4,4,4,115,4,4,0,0,0,0,0,1,114,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,117,6,6,6,6,6,117,6,6,6,6,6,0,0,0,0,0,0,0,11,11,11,11,11,11,11,11,11,11,0,0,4,4,4,4,4,4,115,4,115,4,4,4,4,4,4,115,0,0,0,0,0,0,0,0,2,119,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,2,2,119,2,0,0,0,0,0,0,0,0,0,0,0,0,11,11,11,11,11,11,11,11,11,11,0,0,4,4,4,4,4,115,4,4,4,4,4,4,4,115,4,115,0,0,0,0,0,0,0,0,2,2,2,119,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0,11,11,11,11,11,11,11,11,11,11,0,0,4,4,4,4,4,4,4,4,4,4,115,4,4,4,4,4,0,0,0,0,0,0,0,0,2,119,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,2,2,119,2,0,0,0,0,0,0,0,0,0,0,0,0,11,11,11,11,11,11,11,11,11,11,0,0,4,4,4,4,4,4,4,115,115,4,4,4,4,4,115,4,0,0,0,0,0,0,0,0,119,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0,11,11,11,11,11,11,11,11,11,11,0,0,0,0,0,0,0,0,2,2,2,2,0,0,0,0,0,0,0,0,0,0,11,11,11,11,11,11,11,11,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0,11,11,11,11,11,11,118,11,11,11,0,0,0,0,0,0,0,0,2,2,119,2,0,0,0,0,0,0,0,0,0,0,11,11,11,11,11,11,11,11,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,2,119,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2,2,0,0,0,0,0,0,0,0,0,0,118,11,11,11,11,11,11,11,11,0,0,0,0,0,0,4,115,4,4,115,4,4,4,4,0,0,
+0,6,6,117,6,6,117,6,6,6,117,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2,2,0,0,0,0,0,0,0,0,0,0,11,11,11,11,11,11,11,11,11,0,0,0,0,0,0,115,4,4,4,4,4,4,4,4,0,0,
+0,6,117,6,6,6,6,6,6,6,117,0,0,0,0,0,0,114,1,1,1,1,1,114,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2,2,0,5,5,5,5,116,116,5,5,5,5,11,11,11,11,11,118,11,11,0,0,0,0,0,0,4,4,4,4,4,4,4,4,4,0,0,
+0,6,6,6,6,6,6,6,6,6,6,0,0,0,0,0,0,1,1,1,1,1,1,114,114,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2,2,0,5,5,5,5,5,5,5,5,5,5,11,11,118,11,11,11,11,118,0,0,0,0,0,0,4,4,4,115,4,4,4,4,4,0,0,
+0,117,6,117,117,6,6,6,117,6,117,2,2,2,2,2,2,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2,2,2,116,116,5,5,116,5,5,5,5,5,11,11,11,11,118,11,11,11,2,2,2,2,2,2,4,4,115,4,115,115,4,4,4,0,0,
+0,117,6,6,117,6,6,6,6,6,6,2,2,2,119,2,2,1,1,1,114,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2,119,2,5,5,116,5,5,5,5,5,5,5,0,0,0,2,2,119,2,2,2,2,2,2,2,2,4,4,4,4,4,4,4,4,4,0,0,
+0,6,6,6,6,6,6,6,117,6,6,2,2,2,2,2,2,1,1,114,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2,2,2,5,5,116,5,5,5,5,5,5,5,0,0,0,2,2,119,2,2,2,2,2,2,2,2,4,4,4,4,115,115,4,4,4,0,0,
+0,6,6,6,6,6,117,6,6,6,6,2,2,2,2,119,2,1,1,1,1,1,1,114,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2,2,2,5,5,5,5,5,5,5,5,5,5,0,0,0,2,2,2,2,2,2,2,119,2,2,2,4,4,4,4,4,4,115,4,4,0,0,
+0,6,6,6,6,6,117,6,117,6,6,0,0,0,0,0,0,1,1,1,1,1,114,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,119,2,2,2,0,5,5,5,5,5,5,5,116,5,5,0,0,0,2,2,2,2,0,0,0,0,0,0,0,4,115,4,115,4,4,4,115,4,0,0,
+0,6,117,6,6,6,117,6,117,117,6,0,0,0,0,0,0,114,1,1,1,1,1,114,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,119,119,0,5,5,5,5,116,5,116,5,116,5,0,0,0,2,2,2,2,0,0,0,0,0,0,0,4,4,4,4,4,4,4,4,115,0,0,
+0,117,6,6,6,6,117,6,6,6,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,119,119,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2,2,0,0,0,0,0,0,0,4,4,4,4,4,115,4,115,4,0,0,
+0,6,6,117,6,6,6,117,6,6,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,119,2,2,119,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2,2,0,0,0,0,0,0,0,4,4,4,4,4,4,4,4,4,0,0,
+0,6,117,6,6,6,6,6,6,6,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2,2,0,0,0,0,0,0,0,0,0,2,2,2,2,0,0,0,0,0,
+0,0,0,0,0,0,2,2,119,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,119,2,119,119,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2,2,0,0,0,0,0,0,0,0,0,2,2,2,119,0,0,0,0,0,
+0,0,0,0,0,0,119,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,114,114,1,1,1,1,1,0,0,0,0,0,0,0,0,0,2,2,2,2,0,0,0,0,0,0,0,0,0,2,2,2,2,0,0,0,0,0,
+0,0,0,0,0,0,119,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0,5,5,5,5,5,5,5,5,116,5,0,0,0,0,1,1,1,1,1,1,1,1,1,1,1,1,114,0,0,0,0,0,0,0,0,0,2,2,119,2,0,0,0,0,0,0,0,0,0,2,119,2,2,0,0,0,0,0,
+0,0,0,0,0,0,119,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0,5,5,5,5,116,5,5,116,5,5,0,0,0,0,114,1,1,1,1,1,1,114,1,114,1,1,1,0,0,0,0,0,0,0,0,0,2,2,2,2,0,0,11,11,11,11,11,11,11,11,11,11,2,0,0,0,0,0,
+0,0,0,0,0,0,2,2,2,119,0,0,0,0,0,0,0,0,0,0,0,0,5,5,116,5,5,5,5,5,5,5,0,0,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,2,2,2,119,0,0,11,11,11,11,11,11,11,118,11,118,0,0,0,0,0,0,
+0,0,0,0,0,0,2,2,119,2,0,0,0,0,0,0,0,0,0,0,0,0,5,5,5,5,5,5,116,5,5,5,0,0,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,119,2,2,2,2,2,11,11,11,11,118,118,11,11,11,11,0,0,0,0,0,0,
+0,0,0,6,6,6,6,6,6,6,6,6,6,6,6,0,0,0,0,0,0,0,5,5,5,5,5,5,5,116,5,5,0,0,0,0,114,1,1,1,114,1,1,1,1,1,1,1,114,0,0,0,0,0,0,0,0,0,2,119,2,2,2,2,11,11,118,11,11,11,11,11,11,11,0,0,0,0,0,0,
+0,0,0,6,6,6,6,6,6,6,6,6,6,6,6,0,0,0,0,0,0,0,5,5,5,5,5,5,5,5,5,5,0,0,0,0,1,1,1,1,1,1,1,114,1,1,1,1,1,0,0,0,0,0,0,0,0,0,2,2,2,2,119,2,11,11,11,11,11,11,11,11,11,11,0,0,0,0,0,0,
+0,0,0,6,6,6,6,6,6,6,6,6,6,6,6,2,2,2,2,2,2,2,5,5,116,5,5,5,5,5,5,5,2,119,2,2,1,1,1,1,1,1,114,114,1,1,1,1,1,0,0,114,1,1,1,1,1,1,1,1,1,2,2,2,11,11,11,11,11,11,11,11,11,11,0,0,0,0,0,0,
+0,0,0,6,6,6,6,6,6,6,117,6,117,6,6,2,119,119,2,2,2,2,116,116,116,5,5,5,5,5,5,5,2,2,2,2,1,1,1,114,1,1,1,114,1,1,1,1,1,2,2,1,1,1,1,1,1,1,1,1,1,0,0,0,11,11,118,11,118,11,11,11,11,11,0,0,0,0,0,0,
+0,0,0,6,6,6,6,117,6,6,6,6,6,6,6,2,119,2,119,2,2,2,116,5,5,5,5,5,5,5,5,5,2,2,2,2,1,1,1,114,1,1,1,114,1,1,1,1,114,2,2,1,1,1,114,114,1,1,1,114,1,0,0,0,11,11,11,11,11,11,11,11,118,11,0,0,0,0,0,0,
+0,0,0,6,6,6,6,117,6,6,6,6,6,6,6,2,2,2,2,119,2,2,2,119,119,2,2,2,2,2,2,2,2,2,2,2,1,1,1,114,1,114,1,1,1,1,1,1,1,119,2,1,1,114,114,1,1,114,114,1,1,0,0,0,118,118,11,11,118,11,11,11,11,11,0,0,0,0,0,0,
+0,0,0,6,6,6,117,6,6,6,6,6,117,6,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,114,1,1,1,1,1,1,1,1,1,2,119,1,1,1,1,1,1,1,1,1,1,0,0,0,11,11,11,11,11,118,11,118,11,11,0,0,0,0,0,0,
+0,0,0,6,6,6,6,6,6,6,117,117,117,6,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,114,1,1,1,1,1,1,114,114,114,0,0,1,1,1,1,1,1,114,1,114,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,117,6,6,6,6,6,6,6,6,6,6,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,114,1,114,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="3" name="floor_detail" width="80" height="50">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,134,135,135,135,135,135,135,135,136,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,0,0,124,0,0,0,124,0,0,0,124,0,0,0,124,0,0,123,0,0,0,0,137,138,138,138,138,138,138,138,139,0,0,0,123,0,0,0,123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,0,0,0,0,137,138,138,138,138,138,138,138,139,0,0,0,123,0,0,0,123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,0,0,0,0,137,138,138,138,138,138,138,138,139,0,0,0,123,0,0,0,123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,0,0,0,0,137,138,138,138,138,138,138,138,139,0,0,0,123,0,0,0,123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,137,138,138,138,138,138,138,138,139,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,143,144,144,144,145,0,0,0,0,0,0,0,0,0,0,140,141,141,141,141,141,141,141,142,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,146,147,147,147,148,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,123,123,123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,123,123,123,123,0,0,0,0,0,0,0,0,0,0,0,0,0,149,150,150,150,151,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,124,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,124,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,123,123,123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,123,123,123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,123,123,123,123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,124,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,125,126,126,126,127,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,123,0,0,124,0,123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,0,143,144,144,144,144,144,144,145,0,0,0,0,0,0,0,0,0,123,0,0,124,0,123,0,0,0,128,129,129,129,130,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,123,0,0,0,0,123,0,125,126,126,126,126,127,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,0,146,147,147,147,147,147,147,148,0,0,0,0,123,123,123,123,123,0,0,0,0,0,123,0,0,0,128,129,129,129,130,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,123,0,0,0,0,123,0,128,129,129,129,129,130,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,124,0,0,0,123,0,146,147,147,147,147,147,147,148,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,0,0,0,131,132,132,132,133,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,123,0,0,0,0,123,0,128,129,129,129,129,130,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,0,146,147,147,147,147,147,147,148,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,131,132,132,132,132,133,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,149,150,150,150,150,150,150,151,0,0,0,0,124,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,124,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,124,0,0,0,0,0,0,0,0,0,0,0,0,123,123,123,123,0,0,0,0,0,
+0,0,0,0,0,0,123,123,123,123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,123,123,123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,123,123,0,0,0,0,0,0,
+0,0,0,0,0,0,124,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,124,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,123,123,123,123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,123,123,0,0,123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,0,124,0,0,0,123,0,0,0,0,0,0,0,0,0,0,123,124,0,123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,0,123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,0,0,0,0,0,123,0,0,0,0,0,0,0,0,0,0,123,0,0,123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,0,0,0,0,0,123,0,0,0,0,0,0,0,0,0,0,123,0,0,123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="4" name="shadows" width="80" height="50">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,120,120,120,120,120,120,120,120,120,120,120,120,120,120,120,120,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,120,120,120,120,120,120,120,120,120,120,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,120,120,120,120,120,120,120,120,120,120,120,120,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,121,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,121,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,121,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,120,120,120,120,120,120,120,120,120,120,120,120,120,120,120,120,120,120,120,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,120,120,120,120,120,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,121,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,0,122,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,121,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,121,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,0,122,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,121,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,121,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,0,122,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,0,122,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,0,122,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,0,122,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,0,120,120,120,120,0,0,0,0,120,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,122,0,0,0,0,0,0,120,120,120,120,120,120,120,120,120,0,0,
+0,120,120,120,120,120,0,0,0,0,120,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,122,0,0,0,0,0,0,121,0,0,0,0,0,0,0,122,0,0,
+0,121,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,120,120,120,120,120,120,120,120,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,122,0,120,120,120,120,120,120,120,120,120,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,121,0,0,0,0,0,0,0,122,0,0,
+0,121,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,121,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,122,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,121,0,0,0,0,0,0,0,122,0,0,
+0,121,0,0,0,0,0,0,0,0,0,120,120,120,120,120,120,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,0,120,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,120,120,120,120,120,120,0,0,0,0,0,0,0,0,122,0,0,
+0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,
+0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,
+0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,
+0,121,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,121,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,122,0,121,0,0,0,0,0,0,0,0,122,0,0,0,121,0,0,122,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,122,0,0,
+0,121,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,121,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,122,0,121,0,0,0,0,0,0,0,0,122,0,0,0,121,0,0,122,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,122,0,0,
+0,121,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,122,0,0,
+0,121,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,122,0,0,
+0,121,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,
+0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,
+0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,120,120,120,120,0,0,0,0,120,120,120,120,120,0,0,0,0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,
+0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,120,120,120,120,120,120,120,120,120,120,0,0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,
+0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,0,122,0,0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,121,0,0,122,0,0,120,120,120,120,120,120,120,0,0,0,122,0,0,0,0,0,
+0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,0,122,0,0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,121,0,0,122,0,0,121,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,
+0,0,0,0,0,0,121,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,0,122,0,0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,121,0,0,0,120,120,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,
+0,0,0,120,120,120,0,0,0,0,120,120,120,120,120,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,0,122,0,0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,
+0,0,0,121,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,0,122,0,0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,
+0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,120,120,120,120,120,120,120,0,0,0,0,0,0,0,0,0,0,120,120,120,120,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,120,120,120,120,120,120,120,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,
+0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,120,120,0,0,0,0,0,0,0,0,0,122,0,0,0,121,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,
+0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,121,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,
+0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,121,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,
+0,0,0,121,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,121,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,
+0,0,0,121,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,122,0,0,121,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,121,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,0,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="5" name="walls" width="80" height="50">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,3,12,12,12,12,12,12,12,12,12,12,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,3,12,12,12,12,12,12,12,12,12,12,12,12,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,12,12,12,12,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,3,3,3,3,3,3,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,3,3,3,3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,3,3,3,3,0,0,0,0,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,3,3,3,3,0,0,0,0,3,3,3,3,3,3,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,3,12,12,12,12,0,0,0,0,12,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,3,3,3,3,3,3,3,3,0,0,0,0,3,3,3,3,3,3,3,0,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,3,12,12,12,12,12,12,12,12,12,3,0,
+3,12,12,12,12,12,0,0,0,0,12,3,0,0,0,0,0,0,0,0,0,3,3,3,3,3,3,3,3,3,3,3,3,0,0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,0,0,3,0,
+3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,3,12,12,12,12,12,12,12,12,3,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,3,12,12,12,12,12,12,12,12,12,0,0,0,0,0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,0,0,3,0,
+3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,0,0,3,0,
+3,0,0,0,0,0,0,0,0,0,0,12,12,12,12,12,12,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,12,12,12,12,12,0,0,0,0,0,0,0,0,0,3,0,
+3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,
+3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,
+3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,
+3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,
+3,0,0,0,0,0,0,0,0,0,0,3,3,3,3,3,3,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,3,0,3,0,0,0,0,3,3,3,3,3,3,3,0,0,0,0,0,0,0,0,0,3,0,
+3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,3,0,3,0,0,0,0,3,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,3,0,
+3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,3,3,3,3,3,3,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,3,3,3,3,3,3,3,3,3,3,3,3,0,3,0,0,0,0,3,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,3,0,
+3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,3,0,
+3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,3,3,3,0,0,0,0,3,3,3,3,0,
+3,3,3,3,3,3,0,0,0,0,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,12,12,12,12,0,0,0,0,12,12,12,12,12,3,0,0,0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,
+0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,3,12,12,12,12,12,12,12,12,12,12,3,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,
+0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,3,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,3,0,0,0,0,3,3,12,12,12,12,12,12,12,0,0,0,0,3,0,0,0,0,
+0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,3,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,3,0,0,0,0,3,3,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,
+0,0,0,0,0,3,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,3,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,3,0,0,0,0,12,12,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,
+0,0,3,12,12,12,0,0,0,0,12,12,12,12,12,3,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,3,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,
+0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,3,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,
+0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,12,12,12,12,12,12,12,0,0,0,0,0,0,0,0,0,0,12,12,12,12,0,0,0,0,0,0,0,0,0,0,0,0,0,3,3,12,12,12,12,12,12,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,
+0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,
+0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,3,3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,
+0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,
+0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,
+0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,
+0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,0,0,0,0,0,0,3,0,3,3,3,3,3,3,3,3,3,3,3,3,0,0,0,0,0,
+0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,3,3,3,3,3,3,3,3,3,3,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,3,3,3,3,3,3,3,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="6" name="wall_decor" width="80" height="50">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,152,0,0,153,0,0,152,0,0,154,0,0,156,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,154,0,0,152,0,0,152,0,0,155,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,157,0,0,0,0,0,0,157,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,157,157,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,155,0,0,154,0,0,156,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,157,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,157,0,0,157,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,157,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,157,0,0,157,0,0,0,0,0,0,0,0,0,0,0,0,0,157,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="7" name="furniture" width="80" height="50">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,14,0,0,0,0,0,13,14,0,0,0,0,0,0,0,0,0,42,43,44,0,0,91,92,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,62,0,0,0,0,0,0,79,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,16,0,0,0,0,0,15,16,0,0,0,0,0,0,0,0,0,0,17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,76,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,77,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,86,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,46,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,24,25,26,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,102,0,0,0,0,0,0,0,0,0,47,48,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,27,28,29,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,30,31,32,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,49,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,61,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,85,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,17,13,14,0,0,0,0,0,0,0,17,13,14,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,16,0,0,0,0,0,0,0,0,15,16,17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,18,0,0,0,0,20,21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,19,18,0,0,0,22,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67,67,0,0,0,93,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,68,68,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,43,44,0,0,0,
+0,62,80,0,0,0,81,82,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,99,0,0,0,17,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,43,44,83,84,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,49,0,0,0,0,42,43,44,100,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,49,0,0,0,94,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,49,0,0,0,0,0,0,0,49,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,33,34,35,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,51,52,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,36,37,38,0,0,0,0,0,0,0,0,0,0,69,70,71,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,17,53,54,55,0,101,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,39,40,41,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,51,52,95,96,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,53,54,55,97,98,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62,62,0,103,0,0,104,0,0,62,0,0,0,0,0,78,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,108,109,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,43,44,0,0,0,0,0,0,0,0,0,57,58,0,0,0,0,56,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,62,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,105,0,0,0,0,0,0,0,59,60,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63,64,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,61,0,0,0,0,0,0,0,0,106,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57,58,0,0,0,61,61,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65,66,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59,60,0,0,0,0,0,0,0,0,0,72,73,0,42,43,44,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,76,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,56,0,0,0,0,0,0,0,0,0,0,0,0,0,0,74,75,0,0,17,0,0,102,0,0,0,0,0,0,0,0,0,63,64,0,0,0,0,0,0,0,0,0,
+0,0,0,0,77,0,0,0,24,25,26,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,87,88,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65,66,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,27,28,29,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,89,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,30,31,32,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57,58,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,79,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,56,0,0,0,0,0,0,59,60,0,0,0,0,0,0,0,107,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="8" name="objects" width="80" height="50">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10,0,0,0,0,0,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10,0,0,0,9,0,0,0,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10,0,0,0,0,0,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="9" name="rooms">
+  <object id="1" name="Upper Engine" type="room" x="72" y="96" width="288" height="216"/>
+  <object id="2" name="Reactor" type="room" x="24" y="456" width="240" height="288"/>
+  <object id="3" name="Lower Engine" type="room" x="72" y="888" width="288" height="216"/>
+  <object id="4" name="Security" type="room" x="408" y="480" width="192" height="192"/>
+  <object id="5" name="MedBay" type="room" x="528" y="240" width="240" height="192"/>
+  <object id="6" name="Cafeteria" type="room" x="816" y="48" width="384" height="336"/>
+  <object id="7" name="Weapons" type="room" x="1320" y="72" width="240" height="216"/>
+  <object id="8" name="O2" type="room" x="1296" y="384" width="216" height="168"/>
+  <object id="9" name="Navigation" type="room" x="1656" y="432" width="216" height="288"/>
+  <object id="10" name="Admin" type="room" x="1080" y="480" width="240" height="192"/>
+  <object id="11" name="Storage" type="room" x="864" y="768" width="312" height="312"/>
+  <object id="12" name="Electrical" type="room" x="528" y="792" width="240" height="216"/>
+  <object id="13" name="Communications" type="room" x="1224" y="936" width="240" height="168"/>
+  <object id="14" name="Shields" type="room" x="1536" y="816" width="240" height="240"/>
+ </objectgroup>
+ <objectgroup id="10" name="interactions">
+  <object id="15" name="vent A" type="vent" x="288" y="144" width="24" height="24"/>
+  <object id="16" name="vent A" type="vent" x="96" y="696" width="24" height="24"/>
+  <object id="17" name="vent A" type="vent" x="312" y="1008" width="24" height="24"/>
+  <object id="18" name="vent B" type="vent" x="480" y="624" width="24" height="24"/>
+  <object id="19" name="vent B" type="vent" x="600" y="336" width="24" height="24"/>
+  <object id="20" name="vent B" type="vent" x="720" y="960" width="24" height="24"/>
+  <object id="21" name="vent C" type="vent" x="1512" y="168" width="24" height="24"/>
+  <object id="22" name="vent C" type="vent" x="1824" y="480" width="24" height="24"/>
+  <object id="23" name="vent C" type="vent" x="1728" y="864" width="24" height="24"/>
+  <object id="24" name="vent D" type="vent" x="1272" y="624" width="24" height="24"/>
+  <object id="25" name="vent D" type="vent" x="1128" y="1032" width="24" height="24"/>
+  <object id="26" name="vent D" type="vent" x="936" y="312" width="24" height="24"/>
+  <object id="27" name="emergency button" type="emergency" x="1008" y="192" width="24" height="24"/>
+  <object id="28" name="spawn 1" type="spawn" x="1104" y="192" width="24" height="24"/>
+  <object id="29" name="spawn 2" type="spawn" x="1080" y="240" width="24" height="24"/>
+  <object id="30" name="spawn 3" type="spawn" x="1008" y="264" width="24" height="24"/>
+  <object id="31" name="spawn 4" type="spawn" x="936" y="240" width="24" height="24"/>
+  <object id="32" name="spawn 5" type="spawn" x="912" y="192" width="24" height="24"/>
+  <object id="33" name="spawn 6" type="spawn" x="936" y="144" width="24" height="24"/>
+  <object id="34" name="spawn 7" type="spawn" x="1008" y="120" width="24" height="24"/>
+  <object id="35" name="spawn 8" type="spawn" x="1080" y="144" width="24" height="24"/>
+  <object id="36" name="Fuel Engine" type="task" x="72" y="120" width="72" height="96"><properties><property name="room" value="Upper Engine"/><property name="station" value="st_fuel_tank"/></properties></object>
+  <object id="37" name="Align Engine Output" type="task" x="240" y="72" width="72" height="72"><properties><property name="room" value="Upper Engine"/><property name="station" value="st_lever"/></properties></object>
+  <object id="38" name="Fuel Engine" type="task" x="72" y="936" width="72" height="96"><properties><property name="room" value="Lower Engine"/><property name="station" value="st_fuel_tank"/></properties></object>
+  <object id="39" name="Align Engine Output" type="task" x="264" y="1032" width="72" height="72"><properties><property name="room" value="Lower Engine"/><property name="station" value="st_lever"/></properties></object>
+  <object id="40" name="Start Reactor" type="task" x="24" y="432" width="72" height="72"><properties><property name="room" value="Reactor"/><property name="station" value="st_keypad"/></properties></object>
+  <object id="41" name="Unlock Manifolds" type="task" x="120" y="432" width="96" height="72"><properties><property name="room" value="Reactor"/><property name="station" value="st_manifold"/></properties></object>
+  <object id="42" name="Check Cameras" type="task" x="504" y="456" width="96" height="72"><properties><property name="room" value="Security"/><property name="station" value="st_cams"/></properties></object>
+  <object id="43" name="Submit Scan" type="task" x="648" y="336" width="96" height="96"><properties><property name="room" value="MedBay"/><property name="station" value="scanner"/></properties></object>
+  <object id="44" name="Inspect Sample" type="task" x="696" y="240" width="72" height="72"><properties><property name="room" value="MedBay"/><property name="station" value="st_microscope"/></properties></object>
+  <object id="45" name="Empty Garbage" type="task" x="816" y="144" width="72" height="72"><properties><property name="room" value="Cafeteria"/><property name="station" value="st_trash"/></properties></object>
+  <object id="46" name="Download Data" type="task" x="1128" y="168" width="72" height="72"><properties><property name="room" value="Cafeteria"/><property name="station" value="st_download"/></properties></object>
+  <object id="47" name="Clear Asteroids" type="task" x="1440" y="48" width="96" height="72"><properties><property name="room" value="Weapons"/><property name="station" value="st_target"/></properties></object>
+  <object id="48" name="Clean O2 Filter" type="task" x="1416" y="384" width="72" height="72"><properties><property name="room" value="O2"/><property name="station" value="st_filter"/></properties></object>
+  <object id="49" name="Water Plants" type="task" x="1440" y="480" width="72" height="72"><properties><property name="room" value="O2"/><property name="station" value="st_water_plant"/></properties></object>
+  <object id="50" name="Chart Course" type="task" x="1776" y="600" width="96" height="96"><properties><property name="room" value="Navigation"/><property name="station" value="st_wheel"/></properties></object>
+  <object id="51" name="Stabilize Steering" type="task" x="1656" y="432" width="72" height="72"><properties><property name="room" value="Navigation"/><property name="station" value="st_joystick"/></properties></object>
+  <object id="52" name="Swipe Card" type="task" x="1248" y="456" width="72" height="72"><properties><property name="room" value="Admin"/><property name="station" value="st_card_reader"/></properties></object>
+  <object id="53" name="Upload Data" type="task" x="1224" y="552" width="72" height="72"><properties><property name="room" value="Admin"/><property name="station" value="st_upload"/></properties></object>
+  <object id="54" name="Pick Up Fuel" type="task" x="864" y="768" width="72" height="72"><properties><property name="room" value="Storage"/><property name="station" value="st_gas_can"/></properties></object>
+  <object id="55" name="Empty Chute" type="task" x="1032" y="960" width="96" height="96"><properties><property name="room" value="Storage"/><property name="station" value="st_chute"/></properties></object>
+  <object id="56" name="Fix Wiring" type="task" x="576" y="768" width="72" height="72"><properties><property name="room" value="Electrical"/><property name="station" value="st_wires"/></properties></object>
+  <object id="57" name="Calibrate Distributor" type="task" x="648" y="768" width="72" height="72"><properties><property name="room" value="Electrical"/><property name="station" value="st_distributor"/></properties></object>
+  <object id="58" name="Divert Power" type="task" x="696" y="864" width="72" height="72"><properties><property name="room" value="Electrical"/><property name="station" value="st_power"/></properties></object>
+  <object id="59" name="Fix Lights" type="sabotage" x="504" y="888" width="72" height="72"><properties><property name="room" value="Electrical"/><property name="station" value="st_fuse_box"/></properties></object>
+  <object id="60" name="Download Data" type="task" x="1392" y="936" width="72" height="72"><properties><property name="room" value="Communications"/><property name="station" value="st_download"/></properties></object>
+  <object id="61" name="Fix Comms" type="sabotage" x="1224" y="1032" width="72" height="72"><properties><property name="room" value="Communications"/><property name="station" value="st_radio"/></properties></object>
+  <object id="62" name="Prime Shields" type="task" x="1584" y="792" width="96" height="72"><properties><property name="room" value="Shields"/><property name="station" value="st_shields"/></properties></object>
+ </objectgroup>
+ <objectgroup id="11" name="collisions">
+  <object id="63" name="st_fuel_tank" type="solid" x="96" y="144" width="24" height="48"><properties><property name="room" value="Upper Engine"/></properties></object>
+  <object id="64" name="st_lever" type="solid" x="264" y="96" width="24" height="24"><properties><property name="room" value="Upper Engine"/></properties></object>
+  <object id="65" name="st_fuel_tank" type="solid" x="96" y="960" width="24" height="48"><properties><property name="room" value="Lower Engine"/></properties></object>
+  <object id="66" name="st_lever" type="solid" x="288" y="1056" width="24" height="24"><properties><property name="room" value="Lower Engine"/></properties></object>
+  <object id="67" name="st_keypad" type="solid" x="48" y="456" width="24" height="24"><properties><property name="room" value="Reactor"/></properties></object>
+  <object id="68" name="st_manifold" type="solid" x="144" y="456" width="48" height="24"><properties><property name="room" value="Reactor"/></properties></object>
+  <object id="69" name="st_cams" type="solid" x="528" y="480" width="48" height="24"><properties><property name="room" value="Security"/></properties></object>
+  <object id="70" name="scanner" type="solid" x="672" y="360" width="48" height="48"><properties><property name="room" value="MedBay"/></properties></object>
+  <object id="71" name="st_microscope" type="solid" x="720" y="264" width="24" height="24"><properties><property name="room" value="MedBay"/></properties></object>
+  <object id="72" name="st_trash" type="solid" x="840" y="168" width="24" height="24"><properties><property name="room" value="Cafeteria"/></properties></object>
+  <object id="73" name="st_download" type="solid" x="1152" y="192" width="24" height="24"><properties><property name="room" value="Cafeteria"/></properties></object>
+  <object id="74" name="st_target" type="solid" x="1464" y="72" width="48" height="24"><properties><property name="room" value="Weapons"/></properties></object>
+  <object id="75" name="st_filter" type="solid" x="1440" y="408" width="24" height="24"><properties><property name="room" value="O2"/></properties></object>
+  <object id="76" name="st_water_plant" type="solid" x="1464" y="504" width="24" height="24"><properties><property name="room" value="O2"/></properties></object>
+  <object id="77" name="st_wheel" type="solid" x="1800" y="624" width="48" height="48"><properties><property name="room" value="Navigation"/></properties></object>
+  <object id="78" name="st_joystick" type="solid" x="1680" y="456" width="24" height="24"><properties><property name="room" value="Navigation"/></properties></object>
+  <object id="79" name="st_card_reader" type="solid" x="1272" y="480" width="24" height="24"><properties><property name="room" value="Admin"/></properties></object>
+  <object id="80" name="st_upload" type="solid" x="1248" y="576" width="24" height="24"><properties><property name="room" value="Admin"/></properties></object>
+  <object id="81" name="st_gas_can" type="solid" x="888" y="792" width="24" height="24"><properties><property name="room" value="Storage"/></properties></object>
+  <object id="82" name="st_chute" type="solid" x="1056" y="984" width="48" height="48"><properties><property name="room" value="Storage"/></properties></object>
+  <object id="83" name="st_wires" type="solid" x="600" y="792" width="24" height="24"><properties><property name="room" value="Electrical"/></properties></object>
+  <object id="84" name="st_distributor" type="solid" x="672" y="792" width="24" height="24"><properties><property name="room" value="Electrical"/></properties></object>
+  <object id="85" name="st_power" type="solid" x="720" y="888" width="24" height="24"><properties><property name="room" value="Electrical"/></properties></object>
+  <object id="86" name="st_fuse_box" type="solid" x="528" y="912" width="24" height="24"><properties><property name="room" value="Electrical"/></properties></object>
+  <object id="87" name="st_download" type="solid" x="1416" y="960" width="24" height="24"><properties><property name="room" value="Communications"/></properties></object>
+  <object id="88" name="st_radio" type="solid" x="1248" y="1056" width="24" height="24"><properties><property name="room" value="Communications"/></properties></object>
+  <object id="89" name="st_shields" type="solid" x="1608" y="816" width="48" height="24"><properties><property name="room" value="Shields"/></properties></object>
+  <object id="90" name="table" type="solid" x="864" y="288" width="48" height="48"><properties><property name="room" value="Cafeteria"/></properties></object>
+  <object id="91" name="table" type="solid" x="1104" y="288" width="48" height="48"><properties><property name="room" value="Cafeteria"/></properties></object>
+  <object id="92" name="table" type="solid" x="912" y="72" width="48" height="48"><properties><property name="room" value="Cafeteria"/></properties></object>
+  <object id="93" name="table" type="solid" x="1080" y="72" width="48" height="48"><properties><property name="room" value="Cafeteria"/></properties></object>
+  <object id="94" name="chair" type="solid" x="840" y="288" width="24" height="24"><properties><property name="room" value="Cafeteria"/></properties></object>
+  <object id="95" name="chair" type="solid" x="888" y="336" width="24" height="24"><properties><property name="room" value="Cafeteria"/></properties></object>
+  <object id="96" name="chair" type="solid" x="1080" y="288" width="24" height="24"><properties><property name="room" value="Cafeteria"/></properties></object>
+  <object id="97" name="chair" type="solid" x="1152" y="312" width="24" height="24"><properties><property name="room" value="Cafeteria"/></properties></object>
+  <object id="98" name="engine" type="solid" x="192" y="192" width="72" height="72"><properties><property name="room" value="Upper Engine"/></properties></object>
+  <object id="99" name="panel" type="solid" x="96" y="96" width="24" height="24"><properties><property name="room" value="Upper Engine"/></properties></object>
+  <object id="100" name="barrel" type="solid" x="312" y="264" width="24" height="24"><properties><property name="room" value="Upper Engine"/></properties></object>
+  <object id="101" name="engine" type="solid" x="192" y="984" width="72" height="72"><properties><property name="room" value="Lower Engine"/></properties></object>
+  <object id="102" name="panel" type="solid" x="96" y="888" width="24" height="24"><properties><property name="room" value="Lower Engine"/></properties></object>
+  <object id="103" name="barrel" type="solid" x="312" y="912" width="24" height="24"><properties><property name="room" value="Lower Engine"/></properties></object>
+  <object id="104" name="reactor" type="solid" x="96" y="552" width="72" height="72"><properties><property name="room" value="Reactor"/></properties></object>
+  <object id="105" name="panel" type="solid" x="24" y="456" width="24" height="24"><properties><property name="room" value="Reactor"/></properties></object>
+  <object id="106" name="panel" type="solid" x="216" y="720" width="24" height="24"><properties><property name="room" value="Reactor"/></properties></object>
+  <object id="107" name="desk_pc" type="solid" x="456" y="480" width="72" height="24"><properties><property name="room" value="Security"/></properties></object>
+  <object id="108" name="chair" type="solid" x="480" y="504" width="24" height="24"><properties><property name="room" value="Security"/></properties></object>
+  <object id="109" name="couch" type="solid" x="408" y="576" width="72" height="24"><properties><property name="room" value="Security"/></properties></object>
+  <object id="110" name="bed" type="solid" x="552" y="360" width="24" height="48"><properties><property name="room" value="MedBay"/></properties></object>
+  <object id="111" name="bed" type="solid" x="576" y="384" width="24" height="48"><properties><property name="room" value="MedBay"/></properties></object>
+  <object id="112" name="plant" type="solid" x="744" y="240" width="24" height="24"><properties><property name="room" value="MedBay"/></properties></object>
+  <object id="113" name="turret" type="solid" x="1392" y="168" width="48" height="48"><properties><property name="room" value="Weapons"/></properties></object>
+  <object id="114" name="desk_pc" type="solid" x="1344" y="72" width="72" height="24"><properties><property name="room" value="Weapons"/></properties></object>
+  <object id="115" name="chair" type="solid" x="1368" y="96" width="24" height="24"><properties><property name="room" value="Weapons"/></properties></object>
+  <object id="116" name="o2_tank" type="solid" x="1320" y="408" width="24" height="48"><properties><property name="room" value="O2"/></properties></object>
+  <object id="117" name="o2_tank" type="solid" x="1344" y="408" width="24" height="48"><properties><property name="room" value="O2"/></properties></object>
+  <object id="118" name="plant" type="solid" x="1296" y="528" width="24" height="24"><properties><property name="room" value="O2"/></properties></object>
+  <object id="119" name="plant" type="solid" x="1488" y="528" width="24" height="24"><properties><property name="room" value="O2"/></properties></object>
+  <object id="120" name="plant" type="solid" x="1368" y="504" width="24" height="24"><properties><property name="room" value="O2"/></properties></object>
+  <object id="121" name="desk_pc" type="solid" x="1776" y="432" width="72" height="24"><properties><property name="room" value="Navigation"/></properties></object>
+  <object id="122" name="chair" type="solid" x="1776" y="456" width="24" height="24"><properties><property name="room" value="Navigation"/></properties></object>
+  <object id="123" name="map_table" type="solid" x="1728" y="624" width="72" height="48"><properties><property name="room" value="Navigation"/></properties></object>
+  <object id="124" name="map_table" type="solid" x="1152" y="552" width="72" height="48"><properties><property name="room" value="Admin"/></properties></object>
+  <object id="125" name="chair" type="solid" x="1128" y="576" width="24" height="24"><properties><property name="room" value="Admin"/></properties></object>
+  <object id="126" name="plant" type="solid" x="1080" y="480" width="24" height="24"><properties><property name="room" value="Admin"/></properties></object>
+  <object id="127" name="desk_pc" type="solid" x="1200" y="480" width="72" height="24"><properties><property name="room" value="Admin"/></properties></object>
+  <object id="128" name="big_crate" type="solid" x="912" y="864" width="48" height="48"><properties><property name="room" value="Storage"/></properties></object>
+  <object id="129" name="big_crate" type="solid" x="984" y="912" width="48" height="48"><properties><property name="room" value="Storage"/></properties></object>
+  <object id="130" name="crate" type="solid" x="888" y="960" width="24" height="24"><properties><property name="room" value="Storage"/></properties></object>
+  <object id="131" name="crate" type="solid" x="1056" y="864" width="24" height="24"><properties><property name="room" value="Storage"/></properties></object>
+  <object id="132" name="barrel" type="solid" x="1104" y="912" width="24" height="24"><properties><property name="room" value="Storage"/></properties></object>
+  <object id="133" name="barrel" type="solid" x="1128" y="912" width="24" height="24"><properties><property name="room" value="Storage"/></properties></object>
+  <object id="134" name="crate" type="solid" x="864" y="1056" width="24" height="24"><properties><property name="room" value="Storage"/></properties></object>
+  <object id="135" name="big_crate" type="solid" x="1032" y="1032" width="48" height="48"><properties><property name="room" value="Storage"/></properties></object>
+  <object id="136" name="panel" type="solid" x="528" y="792" width="24" height="24"><properties><property name="room" value="Electrical"/></properties></object>
+  <object id="137" name="panel" type="solid" x="552" y="792" width="24" height="24"><properties><property name="room" value="Electrical"/></properties></object>
+  <object id="138" name="panel" type="solid" x="744" y="792" width="24" height="24"><properties><property name="room" value="Electrical"/></properties></object>
+  <object id="139" name="desk_pc" type="solid" x="624" y="864" width="72" height="24"><properties><property name="room" value="Electrical"/></properties></object>
+  <object id="140" name="dish" type="solid" x="1248" y="936" width="48" height="48"><properties><property name="room" value="Communications"/></properties></object>
+  <object id="141" name="desk_pc" type="solid" x="1320" y="936" width="72" height="24"><properties><property name="room" value="Communications"/></properties></object>
+  <object id="142" name="chair" type="solid" x="1344" y="960" width="24" height="24"><properties><property name="room" value="Communications"/></properties></object>
+  <object id="143" name="shield_gen" type="solid" x="1584" y="888" width="48" height="48"><properties><property name="room" value="Shields"/></properties></object>
+  <object id="144" name="shield_gen" type="solid" x="1656" y="960" width="48" height="48"><properties><property name="room" value="Shields"/></properties></object>
+  <object id="145" name="panel" type="solid" x="1752" y="1032" width="24" height="24"><properties><property name="room" value="Shields"/></properties></object>
+ </objectgroup>
+</map>
