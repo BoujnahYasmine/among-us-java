@@ -1,0 +1,8 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        { "type": "java", "name": "Start STAR CREW server (opens browser)", "request": "launch", "mainClass": "starcrew.Main", "cwd": "${workspaceFolder}" },
+        { "type": "java", "name": "Start STAR CREW server (debug: 2 players)", "request": "launch", "mainClass": "starcrew.Main", "args": "--debug", "cwd": "${workspaceFolder}" },
+        { "type": "java", "name": "Regenerate map", "request": "launch", "mainClass": "starcrew.tools.MapGenerator", "args": "assets/maps", "cwd": "${workspaceFolder}" }
+    ]
+}
