@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>STAR CREW</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#0d0b1c">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Ccircle cx=%228%22 cy=%229%22 r=%226%22 fill=%22%23e5484d%22/%3E%3Ccircle cx=%228%22 cy=%222%22 r=%221.5%22 fill=%22%23f2c94c%22/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="world"></canvas>
+
+<!-- ======================= in-game HUD ======================= -->
+<div id="corner" class="hidden"><canvas id="cornermap" width="260" height="163"></canvas><div id="cornerlabel"></div></div>
+<div id="hud" class="hidden">
+  <div id="taskbar"><div id="taskbarfill"></div><span>TOTAL TASKS COMPLETED</span></div>
+  <div id="tasklist"></div>
+  <div id="rolebox"><div id="role"></div><div id="roomname"></div></div>
+  <div id="sabbanner"></div>
+  <div id="actions"></div>
+  <div id="hint">WASD move &nbsp; E use &nbsp; R report &nbsp; F protect (ghost) &nbsp; M map &nbsp; ESC menu</div>
+</div>
+
+<div id="lobbyhud" class="hidden">
+  <div id="lobbyinfo" class="darkbox"></div>
+  <div id="playerlist" class="panel"></div>
+  <div id="lobbybuttons"></div>
+</div>
+
+<div id="chat" class="hidden">
+  <div id="chatlog"></div>
+  <div class="chatrow"><input id="chatinput" maxlength="80" autocomplete="off" enterkeyhint="send" placeholder="Type a message, ENTER to send"><button id="chatsend" class="btn small" data-action="chatSend">Send</button></div>
+  <div id="chathint">Press ENTER to chat</div>
+</div>
+
+<div id="joystick" class="hidden"><div id="knob"></div></div>
+<button id="menubtn" class="hidden" data-action="pauseToggle" aria-label="Menu">&#9776;</button>
+
+<div id="toasts"></div>
+<div id="countdown" class="hidden"></div>
+<div id="centerhint" class="hidden"></div>
+
+<!-- ======================= menus ======================= -->
+<div id="screen-welcome" class="screen">
+  <div class="welcome-click"></div>
+</div>
+
+<div id="screen-menu" class="screen hidden">
+  <div class="menu">
+    <div class="menu-preview"><canvas id="menupreview" width="96" height="96"></canvas><div id="menuname"></div></div>
+    <div class="menu-buttons">
+      <button class="btn green big" data-action="openJoin">Play</button>
+      <button class="btn big" data-action="openCustomize">Customize</button>
+      <button class="btn big" data-action="openHowTo">How to play</button>
+      <button class="btn big" data-action="toggleGfx">Graphics: Smooth</button>
+    </div>
+  </div>
+  <div id="menumessage" class="message"></div>
+</div>
+
+<div id="screen-join" class="screen hidden">
+  <div class="panel form">
+    <h2>JOIN THE ROOM</h2>
+    <label>Your name (1-10 letters or numbers)<input id="joinname" maxlength="10" autocomplete="off"></label>
+    <label>Room code<input id="joincode" maxlength="6" autocomplete="off" placeholder="ABCDEF"></label>
+    <p class="small">The room code is shown on the host's lobby screen (and in their invite link).</p>
+    <div id="joinmessage" class="message"></div>
+    <div class="row"><button class="btn" data-action="backToMenu">Back</button><button class="btn green" data-action="join">Join</button></div>
+  </div>
+</div>
+
+<div id="screen-customize" class="screen hidden">
+  <div class="panel customize">
+    <h2>CUSTOMIZE</h2>
+    <div class="cz-body">
+      <div class="cz-preview">
+        <div class="cz-stage"><canvas id="czpreview" width="160" height="200"></canvas></div>
+        <div id="czname"></div>
+        <div id="czsummary"></div>
+        <div class="row"><button class="btn small" data-action="czLeft" title="Turn">&#8634;</button><button class="btn small" data-action="czRight" title="Turn">&#8635;</button></div>
+      </div>
+      <div class="cz-right">
+        <label>Name (1-10 letters or numbers)<input id="czinput" maxlength="10" autocomplete="off"></label>
+        <div id="cztabs"></div>
+        <div id="czitems" class="scroll"></div>
+        <div id="czmessage" class="message"></div>
+      </div>
+    </div>
+    <div class="row right"><button class="btn" data-action="czBack">Back</button><button class="btn green" data-action="czSave">Save</button></div>
+  </div>
+</div>
+
+<div id="screen-howto" class="screen hidden">
+  <div class="panel howto">
+    <h2>HOW TO PLAY</h2>
+    <div class="howto-text scroll">
+      <h3>Goal</h3>
+      <p>You and your friends are the crew of a space station, but 1 to 3 of you are secretly <b>impostors</b>.
+        Crewmates win by finishing all their tasks or voting out every impostor. Impostors win when they are as many as the
+        remaining crew, or when a critical sabotage is not fixed in time.</p>
+      <h3>Moving and tasks</h3>
+      <p>Move with WASD or the arrow keys. Your tasks are listed on the left and their stations glow yellow (also on the mini-map).
+        Stand next to a station and press <b>E</b> to open its panel. Walking away or ESC closes it and loses that step.
+        Some tasks have several steps in different rooms, and some machines need time before you can finish them.
+        The green bar shows the whole crew's progress. Press <b>M</b> for the big map.</p>
+      <h3>Impostors</h3>
+      <p>Impostors get fake tasks, see each other's names in red, and can:<br>
+        &bull; <b>KILL (Q)</b> a crewmate in range when the cooldown is over. The body stays on the floor.<br>
+        &bull; <b>VENT (SPACE)</b> on a vent to hide; A/D or arrows jump to connected vents; SPACE again climbs out.<br>
+        &bull; <b>SABOTAGE (TAB)</b>: Lights Out (crew vision shrinks), Comms Jam (task lists hidden), Core Overload (two crew must
+        hold both stabilizers in the Power Core together), Hull Breach (seal the valves in Hydroponics and the Cargo Hold).
+        The last two have a countdown!</p>
+      <h3>Bodies and meetings</h3>
+      <p>Found a body? Press <b>R</b> to report it. You can also press <b>E</b> at the red emergency button in the Command Deck.
+        There is <b>no chat while playing</b> - talk only in meetings. A meeting starts with a <b>discussion</b> (60 seconds by default) where living players chat;
+        when the timer runs out the chat closes and <b>voting</b> opens: pick a player (or SKIP) and confirm with the check mark. You can only vote once.
+        The player with the most votes is ejected; a tie or a skip majority ejects nobody. Then the game continues.</p>
+      <h3>Phones and tablets</h3>
+      <p>On a touch screen, move with the <b>joystick</b> (bottom-left) and tap the big buttons on the right - only the actions you can do right now are shown (USE, REPORT, KILL, VENT, SABOTAGE, PROTECT, EMERGENCY, MAP). The &#9776; button opens the menu. Landscape is best, portrait works too.</p>
+      <h3>Ghosts and Guardian Spirits</h3>
+      <p>Dead players become ghosts: they fly through walls, can only talk to other ghosts (living players never see ghost chat), and crewmate ghosts must still finish their tasks!</p>
+      <p>Dead crewmates are also <b>Guardian Spirits</b> (if the host turned them on): fly close to a living player and press <b>F</b> / <b>PROTECT</b> to shield them for a few seconds.
+        A shielded player cannot be killed - the shield breaks instead and the impostor has to wait for their cooldown again. Only the shielded player and the ghosts can see the shield. There is a cooldown between protections.</p>
+      <h3>Playing with friends</h3>
+      <p>1. One player (the host) runs <b>run.bat</b> on their computer. It opens this page and shows invite links.<br>
+        2. <b>Same Wi-Fi:</b> friends open the host's link (like <code>http://192.168.1.20:7777/?room=ABCDEF</code>) in any browser - phone, laptop - nothing to install.<br>
+        3. <b>Different houses:</b> everyone installs the same free virtual-LAN app (Tailscale, ZeroTier or Radmin VPN), then uses the host's IP from that app.
+        Or the host forwards TCP port 7777 on the router and shares their public IP.<br>
+        4. The first time, Windows asks the host whether Java may use the network: click <b>Allow</b>.</p>
+      <h3>Controls</h3>
+      <p>WASD / arrows move &bull; E use &bull; R report &bull; Q kill &bull; SPACE vent &bull; TAB sabotage map &bull; M map &bull;
+        ENTER chat (lobby, ghosts; in meetings just type) &bull; ESC close panel / pause</p>
+    </div>
+    <div class="row"><button class="btn" data-action="backToMenu">Back</button></div>
+  </div>
+</div>
+
+<div id="screen-connecting" class="screen hidden"><div class="big-text">Connecting...</div></div>
+
+<!-- ======================= overlays ======================= -->
+<div id="settings" class="modal hidden">
+  <div class="panel settings"><h2 id="settingstitle">GAME SETTINGS</h2><div id="settingsrows" class="scroll"></div>
+    <div class="row"><button class="btn" data-action="closeSettings">Close</button></div></div>
+</div>
+
+<div id="taskmodal" class="modal hidden">
+  <div class="panel taskpanel">
+    <img id="taskicon" alt="">
+    <div id="tasktitle"></div>
+    <div id="taskhelp"></div>
+    <button class="btn red x" data-action="closeTask">&#10005;</button>
+    <canvas id="taskcanvas" width="580" height="340"></canvas>
+  </div>
+</div>
+
+<div id="bigmap" class="modal hidden">
+  <div id="bigmaptitle"></div>
+  <div id="bigmapwrap"><canvas id="bigmapcanvas"></canvas><div id="sabbuttons"></div></div>
+  <div id="bigmapnote"></div>
+</div>
+
+<div id="meeting" class="screen hidden">
+  <div class="panel meeting">
+    <div class="meeting-head"><h2>WHO IS THE IMPOSTOR?</h2><div id="meetwhy"></div></div>
+    <div class="meeting-body">
+      <div class="meeting-left">
+        <div id="meettimer"><div id="meettimerfill"></div></div>
+        <div id="meetlabel"></div>
+        <div id="meetcards" class="scroll"></div>
+        <div id="meetskip"></div>
+        <div id="meetstatus"></div>
+      </div>
+      <div class="meeting-chat" id="meetchat">
+        <div class="chat-title">DISCUSSION CHAT</div>
+        <div id="meetchatlog" class="scroll"></div>
+        <div class="chatrow"><input id="meetchatinput" maxlength="80" autocomplete="off" enterkeyhint="send" placeholder="Type a message and press ENTER"><button id="meetsend" class="btn small" data-action="meetSend">Send</button></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="gameover" class="screen hidden"></div>
+
+<div id="pause" class="modal hidden">
+  <div class="panel small-panel"><h2>PAUSED</h2>
+    <button class="btn big" data-action="resume">Resume</button>
+    <button class="btn big" data-action="toggleGfx">Graphics: Smooth</button>
+    <button class="btn red big" data-action="leave">Leave game</button></div>
+</div>
+
+<div id="fade"></div>
+<script type="module" src="game.js"></script>
+</body>
+</html>
